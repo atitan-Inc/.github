@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Where innovation meets connection</strong><br/>
-  A California-based team building the next generation of wireless audio.
+  A tech house based out of California, USA.
 </p>
 
 <p align="center">
@@ -24,9 +24,9 @@
 
 ## About Us
 
-We're a team of eight harnessing **Auracast** and **LE Audio over Bluetooth Low Energy** to deliver dynamic audio experiences for consumers and commercial spaces. We bridge the gap between available technology and what the market needs — user-friendly hardware and software that power the next era of audio.
+aTitan is a tech house based out of California, USA. We build hardware and software, from wireless audio devices to a place for the webpages your AI agent makes.
 
-**Turn your legacy into legendary.**
+Our audio products use **Auracast** and **LE Audio over Bluetooth Low Energy** to bring dynamic sound to consumers and commercial spaces.
 
 ## Our Products
 
@@ -38,6 +38,8 @@ We're a team of eight harnessing **Auracast** and **LE Audio over Bluetooth Low 
 </p>
 
 A standalone device that originates Auracast broadcasts, receives them, or bridges wired and wireless audio — extending any legacy speaker system into an Auracast network. Available in **Ghost White** and **Midnight Black**.
+
+**Turn your legacy into legendary.**
 
 - Up to **150 meters** range · **12 hr** transmit / **16 hr** receive battery life
 - 3.5mm aux & RCA connections · USB-C charging
@@ -60,6 +62,16 @@ A next-generation hub for whole-property audio routing with smart home integrati
 ### connectR PRO™ — Enterprise
 
 Auracast-powered solutions for **museums, retail, hospitality, fitness, airports, and more** — with location and zone management, AI-powered voice guided tours, and professional installation support.
+
+### Platform: webpages from your agent
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/platform-page.png" alt="A page published on Platform: a slow, generative eclipse of colour with a Come inside button, at tyler.pl4m.site" width="480" />
+</p>
+
+Give your agent instantly deployable webpages. Ask Claude, Cursor or any agent that supports MCP to make a page, and get a link you can share. New pages are private until you choose who can open them.
+
+[pl4m.com](https://pl4m.com) · [Docs](https://docs.pl4m.com) · [Plugin](https://github.com/atitan-Inc/pl4m-plugin)
 
 ## The Team
 
