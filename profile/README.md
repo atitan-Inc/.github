@@ -22,6 +22,12 @@
   <a href="https://www.atitan.tech"><img src="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/button-atitan.svg" alt="atitan.tech" height="40" /></a>
 </p>
 
+<p align="center">
+  <a href="https://app.connectr.live"><img src="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/button-connectr-web.svg" alt="connectR Web App" height="40" /></a>
+  <a href="https://apps.apple.com/us/app/connectr-music/id6749651052"><img src="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/button-connectr-ios.svg" alt="Download connectR on iOS" height="40" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.atitaninc.connectr"><img src="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/button-connectr-android.svg" alt="Download connectR on Android" height="40" /></a>
+</p>
+
 ---
 
 ## What We Do
@@ -82,7 +88,7 @@ aTitan takes technology from idea to working product. We develop our own product
   <tr>
     <td align="center"><a href="https://www.linkedin.com/in/cayden-colasse"><img src="https://cdn.atitan.tech/company/team-headshots/cayden.jpeg" width="100" style="border-radius:50%" alt="Cayden"/><br/><b>Cayden Colasse</b></a><br/>Founder & CEO</td>
     <td align="center"><a href="https://www.linkedin.com/in/tylew"><img src="https://cdn.atitan.tech/company/team-headshots/tyler.png" width="100" style="border-radius:50%" alt="Tyler"/><br/><b>Tyler Lewis</b></a><br/>Co-Founder & CTO</td>
-    <td align="center"><a href="https://www.linkedin.com/in/arkadiusz-grzelka-244402114"><img src="https://cdn.atitan.tech/company/team-headshots/ark.jpeg" width="100" style="border-radius:50%" alt="Ark"/><br/><b>Arkadiusz Grzelka</b></a><br/>Embedded Firmware</td>
+    <td align="center"><a href="https://www.linkedin.com/in/arkadiusz-grzelka-244402114/"><img src="https://cdn.atitan.tech/company/team-headshots/ark.jpeg" width="100" style="border-radius:50%" alt="Ark"/><br/><b>Arkadiusz Grzelka</b></a><br/>Embedded Firmware</td>
   </tr>
   <tr>
     <td align="center"><a href="https://www.linkedin.com/in/christianreyessantos"><img src="https://cdn.atitan.tech/company/team-headshots/christian.jpeg" width="100" style="border-radius:50%" alt="Christian"/><br/><b>Christian Reyes Santos</b></a><br/>Mobile Engineer</td>
