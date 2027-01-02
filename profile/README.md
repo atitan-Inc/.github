@@ -1,77 +1,80 @@
 <p align="center">
   <a href="https://www.atitan.tech">
-    <img src="https://cdn.atitan.tech/devices/splitr/ghost-white/SplitR - V2.0 - ghost White - 4K-3 - CROPPED - Atitan.PNG" alt="splitR by atitan" width="480" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/atitan-logo-dark.svg">
+      <img alt="aTitan" src="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/atitan-logo-light.svg" width="400">
+    </picture>
   </a>
 </p>
 
-<h1 align="center">atitan</h1>
+<h1 align="center">A Technology Development House</h1>
 
 <p align="center">
-  <strong>Where innovation meets connection</strong><br/>
-  A tech house based out of California, USA.
+  We design, engineer and build hardware, firmware, apps and AI tools.<br/>
+  Santa Barbara, California
 </p>
 
 <p align="center">
-  <a href="https://www.atitan.tech">Website</a> ·
-  <a href="https://www.linkedin.com/company/atitan">LinkedIn</a> ·
-  <a href="https://www.instagram.com/atitan.tech/">Instagram</a> ·
-  <a href="https://x.com/atitantech">X</a> ·
-  <a href="https://www.youtube.com/@AtitanInc">YouTube</a> ·
-  <a href="https://www.tiktok.com/@atitan.tech">TikTok</a>
+  <a href="https://www.atitan.tech/resources/kickstarter"><img src="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/button-splitr-kickstarter.svg" alt="splitR: soon on Kickstarter" height="40" /></a>
+  <a href="https://connectr.live"><img src="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/button-connectr.svg" alt="connectR.live" height="40" /></a>
+  <a href="https://pl4m.com"><img src="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/button-pl4m.svg" alt="PL4M" height="40" /></a>
+  <a href="https://akouo.ai"><img src="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/button-akouo.svg" alt="akouo.ai" height="40" /></a>
+  <a href="https://www.atitan.tech"><img src="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/button-atitan.svg" alt="atitan.tech" height="40" /></a>
 </p>
 
 ---
 
-## About Us
+## What We Do
 
-aTitan is a tech house based out of California, USA. We build hardware and software, from wireless audio devices to a place for the webpages your AI agent makes.
+aTitan takes technology from idea to working product. We develop our own products, and we build for other companies too.
 
-Our audio products use **Auracast** and **LE Audio over Bluetooth Low Energy** to bring dynamic sound to consumers and commercial spaces.
+- **Apps:** iOS, Android and web, from consumer apps to venue dashboards
+- **Hardware:** product and electronics design, from first prototype to production-ready units
+- **Circuit boards:** schematics, board layout and prototype boards
+- **Firmware:** Zephyr RTOS, Bluetooth® LE Audio and Auracast™
+- **AI tools:** agent publishing, voice and hand control
+
+<p>
+  <a href="https://www.atitan.tech/services/technical-development"><img src="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/button-start-a-project.svg" alt="Start a project" height="40" /></a>
+</p>
 
 ## Our Products
 
-### splitR™ — Wireless Audio Adapter
+### Audio hardware
 
-<p align="center">
-  <img src="https://cdn.atitan.tech/devices/splitr/ghost-white/SplitR - V2.0 - ghost White - 4K-6 - Atitan.png" alt="splitR Ghost White" width="320" />
-  <img src="https://cdn.atitan.tech/devices/splitr/eerie-black/SplitR - V2.0 - Eerie Black - 4K-6 - Atitan.png" alt="splitR Midnight Black" width="320" />
-</p>
+| Product | What it does | Status |
+| --- | --- | --- |
+| [**splitR®**](https://www.atitan.tech/products/splitr) | Brings Auracast™ to the speakers and headphones you already own | [Kickstarter, March 2027](https://www.atitan.tech/resources/kickstarter) |
+| [**splitR Pro™**](https://www.atitan.tech/products/splitr-pro) | Venue-scale broadcast hub with nine simultaneous streams | [Register interest](https://www.atitan.tech/products/splitr-pro) |
+| [**AuraMini**](https://www.atitan.tech/products/auramini) | Compact portable speaker that joins nearby Auracast™ broadcasts | Order now, ships April 2027 |
+| [**AuraPhones**](https://www.atitan.tech/products/auraphones) | Over-ear headphones that join nearby Auracast™ broadcasts | Order now, ships April 2027 |
 
-A standalone device that originates Auracast broadcasts, receives them, or bridges wired and wireless audio — extending any legacy speaker system into an Auracast network. Available in **Ghost White** and **Midnight Black**.
+### Apps
 
-**Turn your legacy into legendary.**
+| Product | What it does | Status |
+| --- | --- | --- |
+| [**connectR™**](https://connectr.live) | Listen together across Apple Music, Spotify, Tidal and SoundCloud | [iOS](https://apps.apple.com/us/app/connectr-music/id6749651052) · [Android](https://play.google.com/store/apps/details?id=com.atitaninc.connectr) · [Web](https://app.connectr.live) |
+| [**connectR PRO™**](https://www.atitan.tech/products/connectr-pro) | Zone control and multilingual broadcasts for venues | [Join the waitlist](https://www.atitan.tech/products/connectr-pro) |
 
-- Up to **150 meters** range · **12 hr** transmit / **16 hr** receive battery life
-- 3.5mm aux & RCA connections · USB-C charging
-- Setup in under 5 minutes — no wires, no limits
+### AI and agents
 
-### connectR™ — Unified Audio App
+| Product | What it does | Status |
+| --- | --- | --- |
+| [**Platform (PL4M)**](https://pl4m.com) | Gives your agent instantly deployable webpages | [Start free](https://pl4m.com) · [Docs](https://docs.pl4m.com) |
+| [**akouo.Os**](https://akouo.ai) | Use your computer with your voice, lips and hands | [Mac and Windows](https://akouo.ai), open source |
 
-<p align="center">
-  <img src="https://cdn.atitan.tech/software/connectr/connectr-apps.png" alt="connectR app" width="480" />
-</p>
+### For developers
 
-One app to unify **Apple Music, Spotify, Tidal, and SoundCloud**. Queue music from any service, create group listening sessions, share playlists across platforms, and manage all your connected devices.
+| Product | What it does | Status |
+| --- | --- | --- |
+| [**AriaCast SDK**](https://www.atitan.tech/services/ariacast-sdk) | Zephyr RTOS firmware that adds LE Audio and Auracast™ to your hardware | [Request documentation](https://www.atitan.tech/services/ariacast-sdk) |
+| [**connectR API**](https://www.atitan.tech/services/connectr-api) | Five APIs for venues, listening data, playback and speaker tuning | [Request access](https://www.atitan.tech/services/connectr-api) |
 
-Available on iOS and Android — works with or without splitR™.
+## Open Source
 
-### splitR+™ — Advanced Hub
-
-A next-generation hub for whole-property audio routing with smart home integrations, professional DAW support, advanced EQ, zone management, and multi-room control.
-
-### connectR PRO™ — Enterprise
-
-Auracast-powered solutions for **museums, retail, hospitality, fitness, airports, and more** — with location and zone management, AI-powered voice guided tours, and professional installation support.
-
-### Platform: webpages from your agent
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/atitan-Inc/.github/main/profile/images/platform-page.png" alt="A page published on Platform: a slow, generative eclipse of colour with a Come inside button, at tyler.pl4m.site" width="480" />
-</p>
-
-Give your agent instantly deployable webpages. Ask Claude, Cursor or any agent that supports MCP to make a page, and get a link you can share. New pages are private until you choose who can open them.
-
-[pl4m.com](https://pl4m.com) · [Docs](https://docs.pl4m.com) · [Plugin](https://github.com/atitan-Inc/pl4m-plugin)
+- [**akouo**](https://github.com/atitan-Inc/akouo): dictation by voice or lip reading, plus a hand-controlled mouse for Mac
+- [**pl4m-plugin**](https://github.com/atitan-Inc/pl4m-plugin): MCP server and skills that let coding agents publish to Platform
+- [**pl4m-docs**](https://github.com/atitan-Inc/pl4m-docs): the source of docs.pl4m.com
 
 ## The Team
 
@@ -80,18 +83,21 @@ Give your agent instantly deployable webpages. Ask Claude, Cursor or any agent t
     <td align="center"><a href="https://www.linkedin.com/in/cayden-colasse"><img src="https://cdn.atitan.tech/company/team-headshots/cayden.jpeg" width="100" style="border-radius:50%" alt="Cayden"/><br/><b>Cayden Colasse</b></a><br/>Founder & CEO</td>
     <td align="center"><a href="https://www.linkedin.com/in/tylew"><img src="https://cdn.atitan.tech/company/team-headshots/tyler.png" width="100" style="border-radius:50%" alt="Tyler"/><br/><b>Tyler Lewis</b></a><br/>Co-Founder & CTO</td>
     <td align="center"><a href="https://www.linkedin.com/in/arkadiusz-grzelka-244402114"><img src="https://cdn.atitan.tech/company/team-headshots/ark.jpeg" width="100" style="border-radius:50%" alt="Ark"/><br/><b>Arkadiusz Grzelka</b></a><br/>Embedded Firmware</td>
-    <td align="center"><a href="https://www.linkedin.com/in/christianreyessantos"><img src="https://cdn.atitan.tech/company/team-headshots/christian.jpeg" width="100" style="border-radius:50%" alt="Christian"/><br/><b>Christian Reyes Santos</b></a><br/>Mobile Engineer</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://www.linkedin.com/in/matthew-graham-aa0b08205"><img src="https://cdn.atitan.tech/company/team-headshots/matthew.jpeg" width="100" style="border-radius:50%" alt="Matthew"/><br/><b>Matthew Graham</b></a><br/>Web Development</td>
+    <td align="center"><a href="https://www.linkedin.com/in/christianreyessantos"><img src="https://cdn.atitan.tech/company/team-headshots/christian.jpeg" width="100" style="border-radius:50%" alt="Christian"/><br/><b>Christian Reyes Santos</b></a><br/>Mobile Engineer</td>
     <td align="center"><a href="https://www.linkedin.com/in/moshekc47"><img src="https://cdn.atitan.tech/company/team-headshots/moshe.jpeg" width="100" style="border-radius:50%" alt="Moshe"/><br/><b>Moshe KC</b></a><br/>Business Development</td>
     <td align="center"><a href="https://www.linkedin.com/in/joaquin-t-39162728a"><img src="https://cdn.atitan.tech/company/team-headshots/joaquin.jpeg" width="100" style="border-radius:50%" alt="Joaquin"/><br/><b>Joaquin T</b></a><br/>Operations</td>
-    <td align="center"><a href="https://www.linkedin.com/in/makai-harris"><img src="https://cdn.atitan.tech/company/team-headshots/makai.jpeg" width="100" style="border-radius:50%" alt="Makai"/><br/><b>Makai Harris</b></a><br/>Marketing</td>
   </tr>
 </table>
 
 ---
 
 <p align="center">
-  <a href="https://www.atitan.tech"><strong>www.atitan.tech</strong></a>
+  <a href="https://www.atitan.tech">Website</a> ·
+  <a href="https://www.linkedin.com/company/atitan">LinkedIn</a> ·
+  <a href="https://www.instagram.com/atitan.tech/">Instagram</a> ·
+  <a href="https://x.com/atitantech">X</a> ·
+  <a href="https://www.youtube.com/@AtitanInc">YouTube</a> ·
+  <a href="https://www.tiktok.com/@atitan.tech">TikTok</a>
 </p>
